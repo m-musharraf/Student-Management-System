@@ -1,4 +1,4 @@
-<img width="881" height="395" alt="Teacher Page" src="https://github.com/user-attachments/assets/4d742272-c17d-41d4-bfc5-0fb1350e39bb" /><img width="880" height="393" alt="Login Page" src="https://github.com/user-attachments/assets/49568542-4148-4b44-a604-6fab8e348932" /><img width="880" height="393" alt="Login Page" src="https://github.com/user-attachments/assets/cdd13fc0-7241-48f5-9765-8672ea5e0e5a" /># Student Management System
+# Student Management System
 
 ## Overview
 
